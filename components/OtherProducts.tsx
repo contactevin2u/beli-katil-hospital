@@ -78,8 +78,10 @@ export function OtherProducts() {
           </h2>
           <p className="section-sub">
             Most family perlukan lebih daripada katil je. Kami satu tempat untuk peralatan jaga
-            di rumah di Malaysia: mesin CPAP & BiPAP untuk sleep apnea, mesin oksigen, air
-            mattress, kerusi roda, walker — sama level service, sama support, sama standard.
+            di rumah di Malaysia: mesin CPAP & BiPAP untuk sleep apnea,{' '}
+            <a href="https://oxygen-concentrator.my/mesin-oksigen/" className="underline text-brand-700 hover:text-brand-800">mesin oksigen</a>,{' '}
+            <a href="https://www.katil-hospital-bed.my/tilam-angin-pesakit/" className="underline text-brand-700 hover:text-brand-800">air mattress</a>,{' '}
+            <a href="https://travelwheelchair.my/" className="underline text-brand-700 hover:text-brand-800">kerusi roda</a>, walker — sama level service, sama support, sama standard.
           </p>
         </div>
 
