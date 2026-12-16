@@ -14,7 +14,7 @@ function Row({ items, reverse = false, duration }: { items: string[]; reverse?: 
         {/* Senarai digandakan dua kali untuk loop tanpa sambungan */}
         {[...items, ...items].map((src, i) => (
           <div
-            key={`${src}-${i}`}
+            key={`photo-${i}`}
             className="relative h-40 w-40 sm:h-52 sm:w-52 shrink-0 overflow-hidden rounded-2xl border border-slate-200 shadow-soft"
           >
             <Image
